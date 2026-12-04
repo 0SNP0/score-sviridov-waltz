@@ -55,18 +55,13 @@ sopranoSaxAfterTenCue = {
   gis''8( \mf a''8 gis''8 fis''8 dis''8 bis'8 |
   gis'4) r4  r4 |
 
-  R2. |
-  R2. |
+  R2.*2 |
   gis''8(  a''8 gis''8 fis''8 dis''8 bis'8 |
   gis'4) r4 r4 |
-  R2. |
-  R2. |
+  R2.*2 |
   cis'''8(  d'''8 cis'''8 b''8 gis''8 eis''8 |
   cis''4) r4 r4 |
-  R2. |
-  R2. |
-  R2. |
-  R2. |
+  R2.*4 |
 
   e''8( \ff gis''8) gis''4-. fis''4-. |
   e''4-. r4 r4 |
@@ -103,12 +98,8 @@ sopranoSaxBridge = {
   b'4-. a'4. b'8 |
   a'2 gis'4~ |
   gis'2~ gis'8 r8 |
-  % Bars 129–132
-  r4  r4 r4 |
-  R2.*3 |
-  R2.  |
-  R2.*2 |
-  R2.  |
+  % Bars 129–136
+  R2.*8 |
   % Bars 137–140
   b'4. _\markup \italic { "espr." }( \pp cis''8  gis'8 cis''8 |
   b'4) gis''4. gis''8 |
